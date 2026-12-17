@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>YouTube Proxy — проверка плеера</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><div><strong>YouTube Proxy</strong><span class="sub"> · тест встроенного плеера</span></div><span id="network" class="sub">Проверка адреса</span></header>
+  <main>
+    <div class="video"><div id="player"><p>Нажмите «Загрузить тест», чтобы подключить официальный плеер.</p></div></div>
+    <div class="actions" aria-label="Управление тестом">
+      <button id="demo" type="button">Загрузить тест</button>
+      <label for="video-id">ID видео</label>
+      <input id="video-id" maxlength="11" value="M7lc1UVf-VE" spellcheck="false" autocomplete="off">
+      <button id="choose" type="button">Загрузить ID</button>
+      <button id="play" type="button" disabled>Играть</button>
+      <button id="pause" type="button" disabled>Пауза</button>
+      <button id="video-focus" type="button" disabled>К плееру</button>
+    </div>
+    <div id="status" class="status" role="status" aria-live="polite">Ожидание</div>
+    <div class="sub" id="detail">Тест не проверяет настройки прокси автоматически. Реклама и стандартные элементы YouTube сохраняются.</div>
+  </main>
+  <script src="player.js"></script>
+</body>
+</html>
